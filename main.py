@@ -4,9 +4,9 @@
 import os
 
 LINE = (
-    "Leeks, cream, Parmesan: char halved leeks cut-side down till "
-    "black-edged, braise in cream 15 minutes, broil Parmesan golden "
-    "— silky, smoky, Paris-bistro rich."
+    "Leeks, cream, Parmesan: char halves cut-side down in a dry pan "
+    "till black-edged, braise in cream 15 min, broil Parmesan golden "
+    "— smoky, silky, bistro-rich."
 )
 
 
